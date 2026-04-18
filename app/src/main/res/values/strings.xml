@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Push-Up Tracker</string>
+    <string name="start_workout">Start Workout</string>
+    <string name="finish_workout">Finish Workout</string>
+    <string name="view_history">View History</string>
+    <string name="workout_history">Workout History</string>
+    <string name="no_workouts">No workouts yet.\nStart your first session!</string>
+    <string name="total_push_ups">Total Push-ups</string>
+    <string name="best_session">Best Session</string>
+    <string name="total_sessions">Total Workouts</string>
+</resources>
